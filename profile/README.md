@@ -15,6 +15,14 @@ From product discovery to international delivery, HIOBuy bridges the gap between
 
 ---
 
+## See HIOBuy in action
+
+Discover how HIOBuy connects product discovery, procurement, warehouse operations, quality control, and international shipping through a unified developer infrastructure.
+
+<a href="https://www.youtube.com/watch?v=gxS8wwvt2VM"><img src="./assets/how-hiobuy-works.webp" alt="Watch How HIOBuy Works on YouTube" width="760"></a>
+
+---
+
 ## 🌐 Infrastructure Capabilities
 
 HIOBuy provides the technology and physical operations behind cross-border commerce.
