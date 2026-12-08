@@ -384,3 +384,18 @@ For integration questions, feature suggestions, and partnership inquiries, conta
 **You build the business. We power what's behind it.**
 
 [Website](https://hiobuy.com/) · [Developer Center](https://developers.hiobuy.com/en) · [Documentation](https://hiobuy.com/en/api-docs)
+
+## Related Developer Platforms
+
+### [Printine](https://github.com/printine)
+
+Print-on-demand infrastructure for developers and businesses.
+
+Build custom product experiences with product design SDKs,
+APIs, open-source web and mobile commerce solutions,
+on-demand manufacturing, and global fulfillment.
+
+- [Developer Platform](https://printine.dev)
+- [GitHub & Open Source](https://github.com/printine)
+- [Storefront Demo](https://demo.printine.dev/)
+- [Product Designer SDK Demo](https://editor.demo.printine.dev/)
